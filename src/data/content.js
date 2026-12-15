@@ -12,7 +12,7 @@ export const skills = [
   {
     category: 'Back-End & Data',
     description: 'Used in Express APIs, CRUD workflows, and SQL-backed apps.',
-    items: ['Node.js', 'Express', 'REST APIs', 'JWT Authentication', 'MySQL', 'SQLite'],
+    items: ['Node.js', 'Express', 'REST APIs', 'JWT Authentication', 'MySQL', 'SQLite', 'Data Analysis', 'SQL Analytics'],
   },
   {
     category: 'Programming Foundations',
@@ -26,8 +26,8 @@ export const skills = [
   },
   {
     category: 'Additional Coursework',
-    description: 'Completed guided courses in React, Firebase and Scrum fundamentals.',
-    items: ['React', 'Firebase', 'Software Testing', 'Scrum'],
+    description: 'Completed guided courses in React, Firebase, SQL analytics and Scrum fundamentals.',
+    items: ['React', 'Firebase', 'Software Testing', 'Scrum', 'Spreadsheets'],
   },
 ]
 
@@ -50,4 +50,6 @@ export const learningStatus = [
   { skill: 'Coursera: Learn Firebase', status: 'completed' },
   { skill: 'Coursera: Advanced React — Testing & Firebase Projects', status: 'completed' },
   { skill: 'Scrum Fundamentals Certified', status: 'completed' },
+  { skill: 'Coursera: Data Analysis with Spreadsheets and SQL', status: 'completed' },
+  { skill: 'Coursera: Advanced SQL Analytics and Query Techniques', status: 'completed' },
 ]

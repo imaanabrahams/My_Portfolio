@@ -89,6 +89,26 @@ export const certifications = [
     pdf: './certifications/coursera-building-web-applications-in-php.pdf',
     image: './certifications/coursera-building-web-applications-in-php.png',
   },
+  {
+    id: 'coursera-data-analysis-with-spreadsheets-and-sql',
+    title: 'Data Analysis with Spreadsheets and SQL',
+    issuer: 'Meta',
+    provider: 'Coursera',
+    date: '15 December 2026',
+    certId: 'CRQWQ8EYOPYU',
+    pdf: './certifications/coursera-data-analysis-with-spreadsheets-and-sql.pdf',
+    image: './certifications/coursera-data-analysis-with-spreadsheets-and-sql.png',
+  },
+  {
+    id: 'coursera-advanced-sql-analytics-and-query-techniques',
+    title: 'Advanced SQL Analytics and Query Techniques',
+    issuer: 'The Skill Valley',
+    provider: 'Coursera',
+    date: '15 December 2026',
+    certId: 'RARLZHT8J7KW',
+    pdf: './certifications/coursera-advanced-sql-analytics-and-query-techniques.pdf',
+    image: './certifications/coursera-advanced-sql-analytics-and-query-techniques.png',
+  },
 ]
 
 export const badges = [
